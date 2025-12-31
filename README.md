@@ -1,16 +1,19 @@
-# flutter_playlist_app
+#  Flutter Music Player App
 
-A new Flutter project.
+A modern and minimal music player application built with Flutter, designed to play local audio files using a clean dark-themed user interface. The app uses the just_audio package for reliable and efficient audio playback.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+##  Features
 
-A few resources to get you started if this is your first Flutter project:
+- Play and pause audio tracks  
+- Playlist with song title and artist name  
+- Modern dark UI design  
+- Local audio playback from assets  
+- Android support (can be extended to iOS)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+##  Technologies Used
+
+- Flutter
+- Dart
+- just_audio
